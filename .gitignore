@@ -1,0 +1,6 @@
+node_modules/
+# Issuer private key and issued-credential data. Never commit these.
+data/
+.env
+*.log
+.DS_Store

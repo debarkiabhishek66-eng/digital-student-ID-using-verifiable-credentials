@@ -1,0 +1,21 @@
+{
+  "name": "digital-student-id-vc",
+  "version": "1.0.0",
+  "description": "Digital student ID cards issued as W3C Verifiable Credentials (JWT, Ed25519, did:key) with issuer, wallet and verifier",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "jose": "^5.9.6",
+    "qrcode": "^1.5.4"
+  }
+}
